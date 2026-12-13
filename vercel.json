@@ -1,0 +1,1 @@
+{ "rewrites": [ { "source": "/ace/:path*", "destination": "https://api.acemusic.ai/:path*" } ] }
